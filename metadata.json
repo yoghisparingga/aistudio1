@@ -1,0 +1,8 @@
+{
+  "name": "InklusiAI",
+  "description": "Multi-modal AI Accessibility App for People with Disabilities and PKBM Learners.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
